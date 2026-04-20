@@ -1,0 +1,30 @@
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*
+
+# Override and plan files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfplan
+
+# tfvars (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform CLI config
+.terraformrc
+terraform.rc
+
+# Optional: ignore per-directory terraform state
+.terraform/*.tfstate
+.terraform/*.tfstate.*
+
